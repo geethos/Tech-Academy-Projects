@@ -1,2 +1,2 @@
 # Tech-Academy-Projects
-This repository isfor my Tech Academy Projects
+This repository is for my Tech Academy Projects
